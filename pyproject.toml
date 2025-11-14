@@ -1,0 +1,15 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "networkx>=3.5",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "scikit-fuzzy>=0.5.0",
+    "scikit-learn>=1.7.2",
+    "streamlit>=1.51.0",
+]
